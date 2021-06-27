@@ -2,7 +2,8 @@
 
 ## The game was made to the following requirements:
 
-### Introduction: Create a new Basic Code project, with starter content, named "Hide and seek with AI" The best approach is to use C++ for building base gameplay systems and performance-critical code with Blueprints used to customize behavior or create composite behaviors from C++ building blocks. Your goal is to create a simple game prototype with AI Bots and a character controller. Consider this project as the early prototype for a Game Designer where all important parameters should be accessible and customizable on the fly;
+### Introduction: 
+Create a new Basic Code project, with starter content, named "Hide and seek with AI" The best approach is to use C++ for building base gameplay systems and performance-critical code with Blueprints used to customize behavior or create composite behaviors from C++ building blocks. Your goal is to create a simple game prototype with AI Bots and a character controller. Consider this project as the early prototype for a Game Designer where all important parameters should be accessible and customizable on the fly;
 
 ### Environment: 
 Location - the big rectangular room 120m x 30m. 
@@ -11,7 +12,8 @@ Win spot - a small green area, located at the opposite end of the room 1m x 1m;
 Small cubes - represent an abstract item player can pick up and throw forward. In the number of twenty-four pieces randomly spawned in the room 0.2m x 0.2m x 0.2m each;
 Big static cube - represents an obstacle. AI bots can't see the player through the obstacles. In the number of twenty-four pieces randomly spawned in the room 3m x 3m x 3m each. 
 
-### Player: Abstract 1m height cylinder: 
+### Player: 
+Abstract 1m height cylinder: 
 First-Person camera view; 
 WASD movement; 
 * LMB - pick up / throw the items; 
@@ -19,7 +21,8 @@ WASD movement;
 * No inventory system, the player can carry only one item at a time;
 * The player's goal is to get from one end of the room to the other. Whenever the player triggers the win spot - game is completed.
 
-### Bots: Abstract AI-driven 1 meter height cylinders in the number of six randomly spawned in the room. AI specifications below: 
+### Bots: 
+Abstract AI-driven 1 meter height cylinders in the number of six randomly spawned in the room. AI specifications below: 
 * AI's goal is to chase and catch the player. If the bot gets the player game is over and should be restarted automatically;
 * The AI's movement speed is twice faster than the player's speed, which makes the  player pretty easy to catch. 
 * Bots chase after the player only when seeing him. The field of view angle is 70 degrees; raycast distance is 20 meters. The player should see the debug splines of FOV;

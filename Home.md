@@ -2,6 +2,9 @@
 
 ## The game was made to the following requirements:
 
+You can download the build of the game by following this link:
+https://drive.google.com/drive/folders/1Lv2eC7pZonif_LkkaODPLO0kKeMMv939?usp=sharing
+
 ### Introduction: 
 Create a new Basic Code project, with starter content, named "Hide and seek with AI" The best approach is to use C++ for building base gameplay systems and performance-critical code with Blueprints used to customize behavior or create composite behaviors from C++ building blocks. Your goal is to create a simple game prototype with AI Bots and a character controller. Consider this project as the early prototype for a Game Designer where all important parameters should be accessible and customizable on the fly;
 
